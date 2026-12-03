@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>London Guide: privacy policy</title>
+<style>
+ body{font:17px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:42rem;margin:2rem auto;padding:0 1rem;color:#1b1f24}
+ h1{font-size:1.7rem} h2{font-size:1.15rem;margin-top:2rem} a{color:#0b5cad}
+ @media (prefers-color-scheme:dark){body{background:#14181d;color:#e6e9ec}a{color:#7db7f5}}
+</style>
+</head>
+<body>
+<h1>London Guide: privacy policy</h1>
+<p>Last updated 3 December 2026.</p>
+<p>London Guide is an Alexa skill that plans journeys in London. You tell it where you are going and when you need to be there, and it tells you the quickest route using Transport for London's public journey planner. This page says what it handles, what it keeps, and how to have it removed.</p>
+
+<h2>What it reads when you use it</h2>
+<ul>
+ <li><strong>What you say:</strong> the places and times in your request, for example "from Camden to Waterloo by six pm". These are sent to Transport for London (TfL) through its journey planner (api.tfl.gov.uk) to work out the route. Nothing that names you is sent: not your name, your email or your Alexa user ID.</li>
+ <li><strong>Your device's postcode (only if you allow it):</strong> if you give the skill permission in the Alexa app, it reads the country and postcode your Alexa device is set up with, so that "how do I get to Heathrow" can start from where the device is. It reads the postcode only, never your full address. It is used for that request and sent to TfL as the starting point. You can turn the permission off in the Alexa app at any time, and the skill then asks you where you are starting from.</li>
+</ul>
+
+<h2>What it keeps</h2>
+<p>To save you repeating yourself, the skill keeps a small record in its own database, tied to the anonymous user ID that Amazon gives the skill (not your name or email):</p>
+<ul>
+ <li>the home and work places you tell it ("my home is Belvedere");</li>
+ <li>the last 15 places you have travelled between;</li>
+ <li>spellings it learned when you confirmed a place it was unsure of, so it hears you better next time;</li>
+ <li>a short log of your last 30 requests: the place words Alexa heard, and whether the skill gave a route, asked a question or could not find the place. This exists so that misheard places can be fixed.</li>
+</ul>
+<p>The device postcode is not kept. The skill does not collect your name, email address, phone number, full address, contacts or payment details. Amazon holds your voice recordings under its own privacy policy, which is not part of this skill.</p>
+
+<h2>Deleting it</h2>
+<p>Say <strong>"Alexa, ask London Guide to forget my places"</strong> and the skill deletes everything it keeps about you. Disabling the skill in the Alexa app stops any further use. To ask for anything else to be removed, open an issue at the address under Contact.</p>
+
+<h2>Who else sees it</h2>
+<p>The skill runs on Amazon's Alexa-hosted service (Amazon Web Services), which stores the record above. The places and times of your request go to TfL as described. Nothing is sold, and nothing is shared with anyone else or used for advertising.</p>
+
+<h2>Children</h2>
+<p>The skill is not directed at children under 13 (or under 16 in the UK) and does not knowingly collect their information.</p>
+
+<h2>Changes</h2>
+<p>If this changes, the date at the top changes with it.</p>
+
+<h2>Contact</h2>
+<p>Questions or requests: <a href="https://github.com/kapoorsunny/london-guide-privacy/issues">github.com/kapoorsunny/london-guide-privacy/issues</a>.</p>
+</body>
+</html>
